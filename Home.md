@@ -21,3 +21,7 @@ $ sass --sourcemap=none --watch mystyles.scss:../../server/public/css/bulma.css
 ```
 
 > If you get any errors, you may not have installed the site dependencies. You should have an untracked `node_modules` folder in both the server and client modules.
+
+### Bundling the JavaScript
+
+Bundling is really easy thanks to [webpack](https://webpack.js.org/). Make sure the site dependencies are installed, navigate into the [client](https://github.com/CraigH2013/mentalmate/tree/master/client) module, and run `npm run dev`. This will put the JavaScript files in the [public/js](https://github.com/CraigH2013/mentalmate/tree/master/server/public/js) folder.
